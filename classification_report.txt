@@ -1,0 +1,26 @@
+Classification Report — Hybrid CNN-BiLSTM with Attention Mechanism
+===================================================================
+Dataset  : 44,898 news articles (True.csv + Fake.csv)
+Split    : 80% Train / 20% Test
+Epochs   : 5  |  Batch Size: 64  |  Optimizer: Adam
+===================================================================
+
+Test Accuracy: 98.94%
+
+              precision    recall  f1-score   support
+
+        Fake       0.99      0.99      0.99      4669
+        Real       0.99      0.99      0.99      4311
+
+    accuracy                           0.99      8980
+   macro avg       0.99      0.99      0.99      8980
+weighted avg       0.99      0.99      0.99      8980
+
+===================================================================
+Confusion Matrix:
+  True Positives  (Fake → Fake) : 4627
+  True Negatives  (Real → Real) : 4258
+  False Positives (Real → Fake) :   53
+  False Negatives (Fake → Real) :   42
+===================================================================
+Note: Run train.py with the full dataset to regenerate this report.
